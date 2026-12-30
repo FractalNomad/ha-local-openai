@@ -1,0 +1,113 @@
+{
+  "title": "Local OpenAI",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure local Assist providers",
+        "description": "Each service is independent. No requests are made when you save.",
+        "sections": {
+          "chat": {
+            "name": "Conversation agent",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank for an unauthenticated service."
+            }
+          },
+          "stt": {
+            "name": "Speech to text",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)",
+              "language": "Assist language"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank for an unauthenticated service.",
+              "language": "Language tag to offer in the pipeline language picker."
+            }
+          },
+          "tts": {
+            "name": "Text to speech",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)",
+              "voice": "Voice",
+              "language": "Assist language"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank for an unauthenticated service.",
+              "voice": "Sent exactly as entered.",
+              "language": "Language tag to offer in the pipeline language picker."
+            }
+          }
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one Local OpenAI entry is needed. Edit its settings instead."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure local Assist providers",
+        "description": "Each service is independent. No requests are made when you save.",
+        "sections": {
+          "chat": {
+            "name": "Conversation agent",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)",
+              "clear_key": "Remove stored bearer key"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank to keep the current key."
+            }
+          },
+          "stt": {
+            "name": "Speech to text",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)",
+              "language": "Assist language",
+              "clear_key": "Remove stored bearer key"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank to keep the current key.",
+              "language": "Language tag to offer in the pipeline language picker."
+            }
+          },
+          "tts": {
+            "name": "Text to speech",
+            "data": {
+              "base_url": "API base URL",
+              "model": "Model",
+              "api_key": "Bearer key (optional)",
+              "voice": "Voice",
+              "language": "Assist language",
+              "clear_key": "Remove stored bearer key"
+            },
+            "data_description": {
+              "base_url": "Include the API prefix, not the operation path.",
+              "api_key": "Leave blank to keep the current key.",
+              "voice": "Sent exactly as entered.",
+              "language": "Language tag to offer in the pipeline language picker."
+            }
+          }
+        }
+      }
+    }
+  }
+}
