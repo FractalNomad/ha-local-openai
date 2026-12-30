@@ -4,8 +4,9 @@ One HA config entry provides a conversation agent, STT engine and TTS engine. Ea
 
 ## Install and configure
 
-1. Copy `custom_components/local_openai/` into the **persistent HA config directory**, so the manifest is at `/config/custom_components/local_openai/manifest.json`. Restart HA Core.
-2. Go to **Settings → Devices & services → Add integration → Local OpenAI**. Enter the three API **bases**, including `/v1` but **not** the operation path. The following are deployment examples, not built-in defaults:
+1. Install from HACS or the Home Assistant Marketplace by adding [`FractalNomad/ha-local-openai`](https://github.com/FractalNomad/ha-local-openai) as a custom repository and installing its latest tagged release. For a manual installation, copy only `custom_components/local_openai/` into the **persistent HA config directory**, so the manifest is at `/config/custom_components/local_openai/manifest.json`. Restart HA Core.
+2. [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=local_openai)
+3. Go to **Settings → Devices & services → Add integration → Local OpenAI**. Enter the three API **bases**, including `/v1` but **not** the operation path. The following are deployment examples, not built-in defaults:
 
    | Section | Base URL | Model | Voice |
    |---|---|---|---|
@@ -14,8 +15,8 @@ One HA config entry provides a conversation agent, STT engine and TTS engine. Ea
    | Text to speech | `http://agentgateway.ai.svc.cluster.local:3000/v1` | `voice` | `file://trump-v2` |
 
    Enter each service's own key **without** the `Bearer ` prefix; leave blank if that service does not require one. Set each speech language tag to the one you want to select for that pipeline stage (for example `en`). Voice is literal text; it is neither a URL for HA to fetch nor a local file path.
-3. Under **Settings → Voice assistants**, create or edit an assistant. Select **Local OpenAI Transcription**, **Local OpenAI Chat** and **Local OpenAI Speech**. For testing, turn off **Prefer handling commands locally** so the utterance reaches Hermes. Leave the pipeline voice unset to use the configured voice. Keep your existing local wake-word engine or on-device detection.
-4. Assign this assistant to the **Office Dot** using its ESPHome assistant/pipeline selector. Keep the old assistant available until the new one passes the live check.
+4. Under **Settings → Voice assistants**, create or edit an assistant. Select **Local OpenAI Transcription**, **Local OpenAI Chat** and **Local OpenAI Speech**. For testing, turn off **Prefer handling commands locally** so the utterance reaches Hermes. Leave the pipeline voice unset to use the configured voice. Keep your existing local wake-word engine or on-device detection.
+5. Assign this assistant to the **Office Dot** using its ESPHome assistant/pipeline selector. Keep the old assistant available until the new one passes the live check.
 
 **To edit:** use **Configure** on the integration entry. Every field is editable. Blank keys retain existing credentials; **Remove stored bearer key** explicitly clears one. Saving reloads the entities with the same IDs. Protect HA's config storage and backups as they contain the keys. When using HTTP rather than HTTPS, keep the network path trusted.
 

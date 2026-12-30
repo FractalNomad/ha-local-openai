@@ -1,13 +1,16 @@
 {
   "domain": "local_openai",
   "name": "Local OpenAI",
-  "codeowners": [],
+  "codeowners": ["@sjenkins"],
   "config_flow": true,
   "dependencies": ["conversation", "stt", "tts"],
-  "documentation": "https://www.home-assistant.io/voice_control/voice_remote_local_assistant/",
+  "documentation": "https://github.com/FractalNomad/ha-local-openai#readme",
   "integration_type": "service",
   "iot_class": "local_push",
+  "issue_tracker": "https://github.com/FractalNomad/ha-local-openai/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "0.1.0"
+  "version": "1.0.0",
+  "categories": ["ai_voice.speech", "ai_voice.voice_assistants"],
+  "connectivity": ["network"]
 }
