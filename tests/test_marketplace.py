@@ -7,7 +7,7 @@ def test_marketplace_manifest_is_complete() -> None:
         (Path(__file__).parents[1] / "custom_components/local_openai/manifest.json").read_text()
     )
 
-    assert manifest["version"] == "1.0.0"
+    assert manifest["version"] == "1.0.1"
     assert manifest["issue_tracker"].startswith("https://")
     assert manifest["documentation"].startswith("https://")
     assert manifest["codeowners"]

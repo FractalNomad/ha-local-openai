@@ -10,7 +10,7 @@
   "issue_tracker": "https://github.com/FractalNomad/ha-local-openai/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "categories": ["ai_voice.speech", "ai_voice.voice_assistants"],
   "connectivity": ["network"]
 }
