@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Local OpenAI Assist brand icon</title>
+  <desc id="desc">A transparent smart speaker icon with voice waves and a central local node.</desc>
+  <defs>
+    <linearGradient id="surface" x1="120" y1="88" x2="392" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FAFC"/>
+      <stop offset="1" stop-color="#C9D6E3"/>
+    </linearGradient>
+    <linearGradient id="voice" x1="145" y1="256" x2="367" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#18BFFF"/>
+      <stop offset=".55" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#FF4F7B"/>
+    </linearGradient>
+  </defs>
+  <rect x="136" y="88" width="240" height="336" rx="92" fill="url(#surface)"/>
+  <rect x="156" y="108" width="200" height="296" rx="76" fill="#122134"/>
+  <g stroke="url(#voice)" stroke-linecap="round" stroke-width="22" fill="none">
+    <path d="M170 256c0-38 22-64 48-64s48 26 48 64"/>
+    <path d="M246 256c0-58 28-92 58-92s58 34 58 92"/>
+    <path d="M170 256c0 38 22 64 48 64s48-26 48-64"/>
+    <path d="M246 256c0 58 28 92 58 92s58-34 58-92"/>
+  </g>
+  <circle cx="256" cy="256" r="34" fill="#F7FAFC"/>
+  <circle cx="256" cy="256" r="18" fill="#18BFFF"/>
+  <g fill="#9BE7FF">
+    <circle cx="256" cy="404" r="12"/>
+    <circle cx="212" cy="386" r="7"/>
+    <circle cx="300" cy="386" r="7"/>
+  </g>
+</svg>
